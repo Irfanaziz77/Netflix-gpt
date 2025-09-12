@@ -1,12 +1,8 @@
-
-import './App.css';
-// import './index.css';
+import Body from "./components/Body";
 
 function App() {
   return (
-    <div className="bg-slate-600">
-         <h1 className="text-center">irfan aziz</h1>
-    </div>
+      <Body/>
   );
 }
 
