@@ -1,0 +1,3 @@
+- [ ] Add ref={name} to the "Full Name" input field in src/components/login.js
+- [ ] Correct the createUserWithEmailAndPassword call to pass email.current.value and password.current.value
+- [ ] Verify updateProfile call is correct
