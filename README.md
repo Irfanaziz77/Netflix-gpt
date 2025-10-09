@@ -28,9 +28,27 @@ fetch data for trailer video
 update store with trailer video data
 Embeded the youtube video and make it autoplay and mute
 tailwind classes to make Main container look awsome
+build movie list
+build movie card
+Tmdb img cdn url
+made the browse page amazing with tailwind css 
+usepopulerMovies Custom hook
+Gpt search featuer 
+gpt search page 
+gpt serach bar
+(Multi-language feature in our app)
+gpt get open ai key
+gpt search api call 
+gptslice added data
+reused movie list component to make movie suggestion container
+memoziation 
+added .env file
+adding .env file to gitignore 
+make our app responsive
 
 
-# build secondary component
+
+
 
 
 
@@ -54,3 +72,4 @@ tailwind classes to make Main container look awsome
 
 
 # Netflix-gpt
+"# Netflix-gpt" 
