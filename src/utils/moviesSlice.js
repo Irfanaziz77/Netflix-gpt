@@ -1,21 +1,44 @@
-import {createSlice} from "@reduxjs/toolkit";
-import reducer from "./userSlice";
+import { createSlice } from "@reduxjs/toolkit";
 
-const moviesSlice = createSlice({
-     name: "movies",
-     initialState: {
-        nowPlayingMovies: null,
-     },
-     reducers:{
-        addNowPlayingMovies : (state, action)=>{
-            state.nowPlayingMovies = action.payload;
-        },
-        addTrailerVideo: (state, action)=>{
-           state.trailerVideo = action.payload;
-        }
-      
-     }
+const movieSlices = createSlice({
+  name: "movies",
+  initialState: {
+    nowPlayingMovie: null,
+    nowPopularMovie: null,
+    nowTrendingMovie: null,
+    nowUpcomingMovie: null,
+    nowTopRatedMovie: null,
+    trailerVideo: null,
+  },
+  reducers: {
+    addNowPlayingMovie: (state, action) => {
+      state.nowPlayingMovie = action.payload;
+    },
+    addNowPopularMovie: (state, action) => {
+      state.nowPopularMovie = action.payload;
+    },
+    addNowTrendingMovie: (state, action) => {
+      state.nowTrendingMovie = action.payload;
+    },
+    addNowUpcomingMovie: (state, action) => {
+      state.nowUpcomingMovie = action.payload;
+    },
+    addNowTopRatedMovie: (state, action) => {
+      state.nowTopRatedMovie = action.payload;
+    },
+    addTrailerVideo: (state, action) => {
+      state.trailerVideo = action.payload;
+    },
+  },
 });
 
-export const {addNowPlayingMovies, addTrailerVideo} = moviesSlice.actions;
-export default moviesSlice.reducer;
+export const {
+  addNowPlayingMovie,
+  addNowPopularMovie,
+  addNowTrendingMovie,
+  addNowUpcomingMovie,
+  addNowTopRatedMovie,
+  addTrailerVideo,
+} = movieSlices.actions;
+
+export default movieSlices.reducer;
