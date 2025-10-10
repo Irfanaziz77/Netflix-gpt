@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import React from "react";
-import Header from "./header";
+import Header from "./Header";
 import { checkValidData } from "../utils/validate";
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword } from "firebase/auth";
 import { auth } from "../utils/firebase";
