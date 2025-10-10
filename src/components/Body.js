@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
-import Login from './login';
-import Browse from './browse';
+import Login from './Login';
+import Browse from './Browse';
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 
 const Body = () => {
